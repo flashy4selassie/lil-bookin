@@ -6,7 +6,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Lil Bookin — The Living Game</title>
 
-}<style>
+<style>
 * { box-sizing: border-box; }
 
 body {
@@ -182,17 +182,33 @@ h1 {
   transform: translateY(-3px);
 }
 
+
 @media (max-width: 500px) {
   #discovery .portals {
     grid-template-columns: 1fr;
   }
+}
 
 .cover button {
   position: relative;
   z-index: 5;
   display: inline-block;
   margin-top: 25px;
+  padding: 14px 23px;
+  border: 1px solid #e8cd78;
+  border-radius: 30px;
+  background: #d6b65e;
+  color: #172014;
+  font-weight: bold;
+  letter-spacing: 2px;
+  cursor: pointer;
 }
+
+.cover button:hover {
+  background: #ffe69a;
+  transform: scale(1.03);
+}
+
 
 </style>
 </head>
