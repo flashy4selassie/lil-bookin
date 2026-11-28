@@ -1,0 +1,946 @@
+lil-bookin/
+├── index.html
+├── css/
+│   └── style.css
+├── js/
+│   └── main.js
+├── assets/
+│   └── images/
+│       └── lil-bookin-world.png   ← YOU place your illustration here
+└── 404.html   
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LIL BOOKIN — The Living Console | The World's First Real Life Game</title>
+  <meta name="description" content="LIL BOOKIN is the world's first Real Life Game (RLG). Dance, rap, beatbox, explore, imagine — everything can be turned into the golden game. Freely receive. Freely give." />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="icon" type="image/png" href="assets/images/lil-bookin-world.png" />
+</head>
+<body>
+
+  <!-- ═══════════ NAVIGATION ═══════════ -->
+  <nav class="nav" id="nav">
+    <a href="#top" class="nav-logo">
+      <span class="nav-logo-icon">📖</span>
+      <span class="nav-logo-text">LIL BOOKIN</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+      <span class="nav-toggle-bar"></span>
+      <span class="nav-toggle-bar"></span>
+      <span class="nav-toggle-bar"></span>
+    </button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#world">The World</a></li>
+      <li><a href="#game">The Game</a></li>
+      <li><a href="#disciplines">Disciplines</a></li>
+      <li><a href="#motto">Motto</a></li>
+      <li><a href="#explore">Explore</a></li>
+    </ul>
+  </nav>
+
+  <!-- ═══════════ HERO ═══════════ -->
+  <section class="hero" id="top">
+    <div class="hero-bg" aria-hidden="true"></div>
+    <div class="hero-content">
+      <p class="hero-welcome">WAG1! WELCOME TO LIL BOOKIN 🌍</p>
+      <h1 class="hero-title">
+        <span class="hero-title-line">LIL</span>
+        <span class="hero-title-line">BOOKIN</span>
+      </h1>
+      <p class="hero-subtitle">THE WORLD'S FIRST RLG — <strong>REAL LIFE GAME</strong></p>
+      <p class="hero-tagline">THE LIVING CONSOLE</p>
+      <img src="assets/images/lil-bookin-world.png"
+           alt="Illustration of the Lil Bookin world — a magical street-art sketchbook world"
+           class="hero-image" />
+      <a href="#world" class="btn btn-primary">Enter the World ↓</a>
+    </div>
+    <div class="hero-scroll-hint" aria-hidden="true">
+      <span class="scroll-arrow">↓</span>
+    </div>
+  </section>
+
+  <!-- ═══════════ THE WORLD ═══════════ -->
+  <section class="section section-world" id="world">
+    <div class="section-inner">
+      <h2 class="section-title" data-reveal>THE WORLD</h2>
+      <p class="section-lead" data-reveal>
+        Lil Bookin is an evolving real-life creative game. It lives in the streets,
+        the forests, the kitchen table, the park bench, the dance floor, the sky.
+        It is not played on a screen — it is played <em>on the world itself</em>.
+      </p>
+      <div class="world-cards">
+        <div class="world-card" data-reveal>
+          <div class="world-card-icon">🌿</div>
+          <h3>Wild &amp; Mystical</h3>
+          <p>Enchanted forests, mysterious landscapes, ancient books and magical symbols hidden in plain sight.</p>
+        </div>
+        <div class="world-card" data-reveal>
+          <div class="world-card-icon">🎤</div>
+          <h3>Street &amp; Sound</h3>
+          <p>Dance, rap, beatboxing, music and movement — the rhythm of everyday life turned into play.</p>
+        </div>
+        <div class="world-card" data-reveal>
+          <div class="world-card-icon">✨</div>
+          <h3>Golden &amp; Cosmic</h3>
+          <p>Alchemy, golden details, futuristic tech and cosmic imagination layered over hand-drawn sketchbook aesthetics.</p>
+        </div>
+        <div class="world-card" data-reveal>
+          <div class="world-card-icon">🗺️</div>
+          <h3>Explore &amp; Discover</h3>
+          <p>Nature, exploration, experimentation — every corner of the world is a level, a quest, a song waiting to be made.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════ THE GAME ═══════════ -->
+  <section class="section section-game" id="game">
+    <div class="section-inner">
+      <h2 class="section-title" data-reveal>THE GAME</h2>
+      <p class="section-lead" data-reveal>
+        Everything can be turned into the golden game — <strong>Lil Bookin</strong>.
+        No paywall. No registration. No screen required. Just you, the world, and the game.
+      </p>
+      <div class="game-steps">
+        <div class="game-step" data-reveal>
+          <span class="game-step-num">01</span>
+          <h3>Enter</h3>
+          <p>Step outside. Look around. The world is already the game.</p>
+        </div>
+        <div class="game-step" data-reveal>
+          <span class="game-step-num">02</span>
+          <h3>Play</h3>
+          <p>Dance. Rap. Beatbox. Move. Explore. Imagine. Experiment. Live it.</p>
+        </div>
+        <div class="game-step" data-reveal>
+          <span class="game-step-num">03</span>
+          <h3>Give</h3>
+          <p>Freely receive. Freely give. The game grows when you share it.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════ DISCIPLINES ═══════════ -->
+  <section class="section section-disciplines" id="disciplines">
+    <div class="section-inner">
+      <h2 class="section-title" data-reveal>THE DISCIPLINES</h2>
+      <p class="section-lead" data-reveal>Ten ways the game lives in the world:</p>
+      <div class="disciplines-grid">
+        <span class="discipline-chip" data-reveal>💃 Dance</span>
+        <span class="discipline-chip" data-reveal>🎤 Rap</span>
+        <span class="discipline-chip" data-reveal>🗣️ Beatboxing</span>
+        <span class="discipline-chip" data-reveal>🎵 Music</span>
+        <span class="discipline-chip" data-reveal>🏃 Movement</span>
+        <span class="discipline-chip" data-reveal>🌿 Nature</span>
+        <span class="discipline-chip" data-reveal>🧭 Exploration</span>
+        <span class="discipline-chip" data-reveal>💭 Imagination</span>
+        <span class="discipline-chip" data-reveal>🧪 Experimentation</span>
+        <span class="discipline-chip" data-reveal>☀️ Everyday Life</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════ MOTTO ═══════════ -->
+  <section class="section section-motto" id="motto">
+    <div class="section-inner">
+      <blockquote class="motto" data-reveal>
+        <p class="motto-line">FREELY RECEIVE.</p>
+        <p class="motto-line">FREELY GIVE.</p>
+      </blockquote>
+      <p class="motto-sub" data-reveal>The founding motto of Lil Bookin. The game is free. The world is free. You are free.</p>
+    </div>
+  </section>
+
+  <!-- ═══════════ EXPLORE / CTA ═══════════ -->
+  <section class="section section-explore" id="explore">
+    <div class="section-inner">
+      <h2 class="section-title" data-reveal>EXPLORE &amp; CONTRIBUTE</h2>
+      <p class="section-lead" data-reveal>
+        Lil Bookin is a living world. It grows when you add to it.
+        Share your moves, your beats, your discoveries, your golden moments.
+      </p>
+      <div class="explore-actions" data-reveal>
+        <a href="#top" class="btn btn-primary">Start Playing</a>
+        <a href="#world" class="btn btn-secondary">Re-enter the World</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════ FOOTER ═══════════ -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <p class="footer-brand">LIL BOOKIN 🌍</p>
+      <p class="footer-motto">Freely Receive. Freely Give.</p>
+      <p class="footer-copy">© 2026 Lil Bookin. The World's First Real Life Game.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+/* ═══════════════════════════════════════
+   LIL BOOKIN — The Living Console
+   Visual direction: magical street-art
+   sketchbook, alchemy gold, cosmic,
+   hand-drawn, layered, vibrant
+   ═══════════════════════════════════════ */
+
+/* ── RESET & BASE ── */
+*, *::before, *::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --gold: #d4a017;
+  --gold-light: #f5d76e;
+  --gold-deep: #8b6914;
+  --ink: #1a1208;
+  --ink-soft: #2d2214;
+  --parchment: #f5e6c8;
+  --parchment-dark: #e8d5a3;
+  --forest: #1a3a2a;
+  --forest-light: #2d5a3f;
+  --cosmic: #1a1040;
+  --cosmic-light: #3d2b6b;
+  --street: #c0392b;
+  --street-light: #e74c3c;
+  --magic: #8e44ad;
+  --magic-light: #bb6bd9;
+  --sky: #2c3e50;
+  --sky-light: #34495e;
+  --text: #f5e6c8;
+  --text-dim: #c4a96a;
+  --radius: 12px;
+  --font-display: 'Georgia', 'Times New Roman', serif;
+  --font-body: 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;
+  --font-accent: 'Courier New', Courier, monospace;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-size: 16px;
+}
+
+body {
+  font-family: var(--font-body);
+  background: var(--ink);
+  color: var(--text);
+  line-height: 1.6;
+  overflow-x: hidden;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+a {
+  color: var(--gold-light);
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+a:hover {
+  color: var(--gold);
+}
+
+/* ── TEXTURE OVERLAY (paper grain) ── */
+body::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  background-image:
+    repeating-linear-gradient(
+      0deg,
+      transparent,
+      transparent 2px,
+      rgba(212, 160, 23, 0.015) 2px,
+      rgba(212, 160, 23, 0.015) 4px
+    ),
+    repeating-linear-gradient(
+      90deg,
+      transparent,
+      transparent 2px,
+      rgba(212, 160, 23, 0.01) 2px,
+      rgba(212, 160, 23, 0.01) 4px
+    );
+  pointer-events: none;
+  z-index: 9999;
+}
+
+/* ── NAVIGATION ── */
+.nav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1rem 2rem;
+  background: rgba(26, 18, 8, 0.85);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(212, 160, 23, 0.2);
+  transition: background 0.3s ease;
+}
+
+.nav-logo {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-family: var(--font-display);
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--gold-light);
+  letter-spacing: 0.1em;
+}
+
+.nav-logo-icon {
+  font-size: 1.5rem;
+}
+
+.nav-links {
+  display: flex;
+  list-style: none;
+  gap: 2rem;
+}
+
+.nav-links a {
+  font-family: var(--font-accent);
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+  color: var(--text-dim);
+  position: relative;
+}
+
+.nav-links a::after {
+  content: '';
+  position: absolute;
+  bottom: -4px;
+  left: 0;
+  width: 0;
+  height: 2px;
+  background: var(--gold);
+  transition: width 0.3s ease;
+}
+
+.nav-links a:hover {
+  color: var(--gold-light);
+}
+
+.nav-links a:hover::after {
+  width: 100%;
+}
+
+.nav-toggle {
+  display: none;
+  flex-direction: column;
+  gap: 5px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 5px;
+}
+
+.nav-toggle-bar {
+  display: block;
+  width: 25px;
+  height: 2px;
+  background: var(--gold-light);
+  transition: all 0.3s ease;
+}
+
+/* ── HERO ── */
+.hero {
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  padding: 6rem 2rem 4rem;
+}
+
+.hero-bg {
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(ellipse at 20% 50%, rgba(142, 68, 173, 0.15) 0%, transparent 50%),
+    radial-gradient(ellipse at 80% 20%, rgba(212, 160, 23, 0.1) 0%, transparent 40%),
+    radial-gradient(ellipse at 50% 80%, rgba(26, 58, 42, 0.2) 0%, transparent 50%),
+    linear-gradient(180deg, var(--ink) 0%, var(--cosmic) 50%, var(--forest) 100%);
+  z-index: 0;
+}
+
+/* Floating particles */
+.hero-bg::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image:
+    radial-gradient(2px 2px at 10% 20%, var(--gold-light), transparent),
+    radial-gradient(2px 2px at 30% 60%, var(--magic-light), transparent),
+    radial-gradient(1px 1px at 50% 30%, var(--gold), transparent),
+    radial-gradient(2px 2px at 70% 70%, var(--gold-light), transparent),
+    radial-gradient(1px 1px at 90% 40%, var(--magic-light), transparent),
+    radial-gradient(2px 2px at 15% 80%, var(--street-light), transparent),
+    radial-gradient(1px 1px at 85% 15%, var(--gold), transparent),
+    radial-gradient(2px 2px at 45% 85%, var(--magic-light), transparent);
+  animation: floatParticles 20s linear infinite;
+}
+
+@keyframes floatParticles {
+  0% { transform: translateY(0); }
+  100% { transform: translateY(-100px); }
+}
+
+.hero-content {
+  position: relative;
+  z-index: 1;
+  text-align: center;
+  max-width: 900px;
+}
+
+.hero-welcome {
+  font-family: var(--font-accent);
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  letter-spacing: 0.3em;
+  color: var(--gold);
+  margin-bottom: 1rem;
+  animation: fadeInUp 1s ease 0.2s both;
+}
+
+.hero-title {
+  font-family: var(--font-display);
+  font-size: clamp(4rem, 12vw, 9rem);
+  line-height: 0.9;
+  margin-bottom: 1.5rem;
+}
+
+.hero-title-line {
+  display: block;
+  background: linear-gradient(135deg, var(--gold-light) 0%, var(--gold) 40%, var(--gold-deep) 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  text-shadow: none;
+  filter: drop-shadow(0 0 30px rgba(212, 160, 23, 0.3));
+  animation: fadeInUp 1s ease 0.4s both;
+}
+
+.hero-subtitle {
+  font-family: var(--font-accent);
+  font-size: clamp(0.9rem, 2vw, 1.2rem);
+  letter-spacing: 0.2em;
+  color: var(--text);
+  margin-bottom: 0.5rem;
+  animation: fadeInUp 1s ease 0.6s both;
+}
+
+.hero-subtitle strong {
+  color: var(--gold-light);
+}
+
+.hero-tagline {
+  font-family: var(--font-display);
+  font-size: clamp(1rem, 2.5vw, 1.4rem);
+  font-style: italic;
+  color: var(--text-dim);
+  margin-bottom: 2rem;
+  animation: fadeInUp 1s ease 0.8s both;
+}
+
+.hero-image {
+  width: 100%;
+  max-width: 700px;
+  margin: 0 auto 2rem;
+  border-radius: var(--radius);
+  box-shadow:
+    0 0 60px rgba(212, 160, 23, 0.2),
+    0 20px 60px rgba(0, 0, 0, 0.5);
+  border: 2px solid rgba(212, 160, 23, 0.3);
+  animation: fadeInUp 1s ease 1s both;
+}
+
+.hero-scroll-hint {
+  position: absolute;
+  bottom: 2rem;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 1;
+  animation: bounce 2s infinite;
+}
+
+.scroll-arrow {
+  font-size: 2rem;
+  color: var(--gold);
+}
+
+@keyframes bounce {
+  0%, 100% { transform: translateX(-50%) translateY(0); }
+  50% { transform: translateX(-50%) translateY(10px); }
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ── BUTTONS ── */
+.btn {
+  display: inline-block;
+  padding: 0.9rem 2.5rem;
+  font-family: var(--font-accent);
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+  border-radius: var(--radius);
+  transition: all 0.3s ease;
+  cursor: pointer;
+  border: none;
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, var(--gold) 0%, var(--gold-deep) 100%);
+  color: var(--ink);
+  box-shadow: 0 4px 20px rgba(212, 160, 23, 0.3);
+}
+
+.btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 30px rgba(212, 160, 23, 0.5);
+  color: var(--ink);
+}
+
+.btn-secondary {
+  background: transparent;
+  color: var(--gold-light);
+  border: 2px solid var(--gold);
+}
+
+.btn-secondary:hover {
+  background: rgba(212, 160, 23, 0.1);
+  transform: translateY(-2px);
+}
+
+/* ── SECTIONS ── */
+.section {
+  padding: 6rem 2rem;
+  position: relative;
+}
+
+.section-inner {
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.section-title {
+  font-family: var(--font-display);
+  font-size: clamp(2rem, 5vw, 3.5rem);
+  text-align: center;
+  margin-bottom: 1rem;
+  background: linear-gradient(135deg, var(--gold-light) 0%, var(--gold) 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.section-lead {
+  text-align: center;
+  max-width: 700px;
+  margin: 0 auto 3rem;
+  font-size: 1.1rem;
+  color: var(--text-dim);
+  line-height: 1.8;
+}
+
+.section-lead strong {
+  color: var(--gold-light);
+}
+
+.section-lead em {
+  color: var(--magic-light);
+  font-style: italic;
+}
+
+/* ── WORLD SECTION ── */
+.section-world {
+  background:
+    radial-gradient(ellipse at 50% 0%, rgba(142, 68, 173, 0.08) 0%, transparent 60%),
+    var(--ink);
+}
+
+.world-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1.5rem;
+}
+
+.world-card {
+  background: rgba(245, 230, 200, 0.04);
+  border: 1px solid rgba(212, 160, 23, 0.15);
+  border-radius: var(--radius);
+  padding: 2rem;
+  text-align: center;
+  transition: all 0.4s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.world-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: linear-gradient(90deg, var(--gold), var(--magic), var(--forest-light));
+  opacity: 0;
+  transition: opacity 0.4s ease;
+}
+
+.world-card:hover {
+  transform: translateY(-5px);
+  border-color: rgba(212, 160, 23, 0.4);
+  box-shadow: 0 10px 40px rgba(212, 160, 23, 0.1);
+}
+
+.world-card:hover::before {
+  opacity: 1;
+}
+
+.world-card-icon {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+}
+
+.world-card h3 {
+  font-family: var(--font-display);
+  font-size: 1.2rem;
+  color: var(--gold-light);
+  margin-bottom: 0.75rem;
+}
+
+.world-card p {
+  font-size: 0.9rem;
+  color: var(--text-dim);
+  line-height: 1.6;
+}
+
+/* ── GAME SECTION ── */
+.section-game {
+  background:
+    radial-gradient(ellipse at 50% 100%, rgba(26, 58, 42, 0.15) 0%, transparent 60%),
+    var(--ink-soft);
+}
+
+.game-steps {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 2rem;
+}
+
+.game-step {
+  text-align: center;
+  padding: 2rem;
+  position: relative;
+}
+
+.game-step-num {
+  font-family: var(--font-display);
+  font-size: 4rem;
+  font-weight: 700;
+  color: rgba(212, 160, 23, 0.15);
+  display: block;
+  margin-bottom: 0.5rem;
+}
+
+.game-step h3 {
+  font-family: var(--font-display);
+  font-size: 1.5rem;
+  color: var(--gold-light);
+  margin-bottom: 0.75rem;
+}
+
+.game-step p {
+  color: var(--text-dim);
+  font-size: 0.95rem;
+  line-height: 1.7;
+}
+
+/* ── DISCIPLINES ── */
+.section-disciplines {
+  background:
+    radial-gradient(ellipse at 30% 50%, rgba(192, 57, 43, 0.08) 0%, transparent 50%),
+    var(--ink);
+}
+
+.disciplines-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1rem;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.discipline-chip {
+  display: inline-block;
+  padding: 0.7rem 1.5rem;
+  background: rgba(245, 230, 200, 0.05);
+  border: 1px solid rgba(212, 160, 23, 0.2);
+  border-radius: 50px;
+  font-family: var(--font-accent);
+  font-size: 0.9rem;
+  color: var(--text);
+  transition: all 0.3s ease;
+  cursor: default;
+}
+
+.discipline-chip:hover {
+  background: rgba(212, 160, 23, 0.1);
+  border-color: var(--gold);
+  transform: scale(1.05);
+  box-shadow: 0 0 20px rgba(212, 160, 23, 0.2);
+}
+
+/* ── MOTTO ── */
+.section-motto {
+  background:
+    radial-gradient(ellipse at 50% 50%, rgba(212, 160, 23, 0.08) 0%, transparent 60%),
+    var(--cosmic);
+  text-align: center;
+  padding: 8rem 2rem;
+}
+
+.motto {
+  margin-bottom: 1.5rem;
+}
+
+.motto-line {
+  font-family: var(--font-display);
+  font-size: clamp(2rem, 6vw, 4rem);
+  font-weight: 700;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  background: linear-gradient(135deg, var(--gold-light) 0%, var(--gold) 50%, var(--gold-deep) 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  filter: drop-shadow(0 0 20px rgba(212, 160, 23, 0.3));
+}
+
+.motto-sub {
+  color: var(--text-dim);
+  font-size: 1rem;
+  max-width: 500px;
+  margin: 0 auto;
+  line-height: 1.7;
+}
+
+/* ── EXPLORE ── */
+.section-explore {
+  background:
+    radial-gradient(ellipse at 70% 50%, rgba(142, 68, 173, 0.1) 0%, transparent 50%),
+    var(--ink);
+}
+
+.explore-actions {
+  display: flex;
+  justify-content: center;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+}
+
+/* ── FOOTER ── */
+.footer {
+  background: var(--ink);
+  border-top: 1px solid rgba(212, 160, 23, 0.15);
+  padding: 3rem 2rem;
+  text-align: center;
+}
+
+.footer-brand {
+  font-family: var(--font-display);
+  font-size: 1.5rem;
+  color: var(--gold-light);
+  margin-bottom: 0.5rem;
+}
+
+.footer-motto {
+  font-family: var(--font-accent);
+  font-size: 0.85rem;
+  color: var(--text-dim);
+  letter-spacing: 0.1em;
+  margin-bottom: 1rem;
+}
+
+.footer-copy {
+  font-size: 0.8rem;
+  color: rgba(196, 169, 106, 0.5);
+}
+
+/* ── SCROLL REVEAL ── */
+[data-reveal] {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+[data-reveal].revealed {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* ── MOBILE NAV ── */
+@media (max-width: 768px) {
+  .nav-toggle {
+    display: flex;
+  }
+
+  .nav-links {
+    position: fixed;
+    top: 60px;
+    right: -100%;
+    flex-direction: column;
+    background: rgba(26, 18, 8, 0.98);
+    width: 250px;
+    height: calc(100vh - 60px);
+    padding: 2rem;
+    gap: 1.5rem;
+    transition: right 0.3s ease;
+    border-left: 1px solid rgba(212, 160, 23, 0.2);
+  }
+
+  .nav-links.active {
+    right: 0;
+  }
+
+  .hero {
+    padding: 5rem 1rem 3rem;
+  }
+
+  .section {
+    padding: 4rem 1rem;
+  }
+
+  .game-steps {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ── REDUCED MOTION ── */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+
+  html {
+    scroll-behavior: auto;
+  }
+
+  [data-reveal] {
+    opacity: 1;
+    transform: none;
+  }
+}   
+// ═══════════════════════════════════════
+// LIL BOOKIN — The Living Console
+// ═══════════════════════════════════════
+
+document.addEventListener('DOMContentLoaded', () => {
+
+  // ── Mobile Nav Toggle ──
+  const navToggle = document.getElementById('navToggle');
+  const navLinks = document.getElementById('navLinks');
+
+  if (navToggle && navLinks) {
+    navToggle.addEventListener('click', () => {
+      const isOpen = navLinks.classList.toggle('active');
+      navToggle.setAttribute('aria-expanded', isOpen);
+    });
+
+    // Close menu when a link is clicked
+    navLinks.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => {
+        navLinks.classList.remove('active');
+        navToggle.setAttribute('aria-expanded', 'false');
+      });
+    });
+  }
+
+  // ── Scroll Reveal ──
+  const revealElements = document.querySelectorAll('[data-reveal]');
+
+  if ('IntersectionObserver' in window) {
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('revealed');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, {
+      threshold: 0.1,
+      rootMargin: '0px 0px -50px 0px'
+    });
+
+    revealElements.forEach(el => observer.observe(el));
+  } else {
+    // Fallback: show everything
+    revealElements.forEach(el => el.classList.add('revealed'));
+  }
+
+  // ── Nav background on scroll ──
+  const nav = document.getElementById('nav');
+  let lastScroll = 0;
+
+  window.addEventListener('scroll', () => {
+    const currentScroll = window.pageYOffset;
+    if (currentScroll > 100) {
+      nav.style.background = 'rgba(26, 18, 8, 0.95)';
+    } else {
+      nav.style.background = 'rgba(26, 18, 8, 0.85)';
+    }
+    lastScroll = currentScroll;
+  }, { passive: true });
+
+});   
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>404 — Lost in the Lil Bookin World</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <section class="hero" style="min-height: 100vh;">
+    <div class="hero-bg"></div>
+    <div class="hero-content">
+      <p class="hero-welcome">WAG1! 🌍</p>
+      <h1 class="hero-title"><span class="hero-title-line">404</span></h1>
+      <p class="hero-subtitle">LOST IN THE LIL BOOKIN WORLD</p>
+      <p class="hero-tagline" style="margin-top: 1rem;">Even the best explorers get turned around sometimes.</p>
+      <a href="index.html" class="btn btn-primary" style="margin-top: 2rem;">Return to the World</a>
+    </div>
+  </section>
+</body>
+</html>   
+</body>
+</html>   
