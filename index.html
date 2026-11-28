@@ -1,0 +1,193 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#10190f">
+  <title>Lil Bookin — The Golden Game</title>
+  <style>
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      color: #f4eedb;
+      background:
+        radial-gradient(ellipse at 50% 10%, #385333 0%, transparent 55%),
+        linear-gradient(160deg, #10190f, #1c2117 60%, #090d0a);
+      font-family: Georgia, serif;
+      min-height: 100vh;
+    }
+
+    header {
+      padding: 24px;
+      text-align: center;
+      letter-spacing: 4px;
+      font:  bold 12px Arial, sans-serif;
+      color: #d8bd6b;
+    }
+
+    main {
+      width: min(900px, 100%);
+      margin: auto;
+      padding: 65px 22px 80px;
+      text-align: center;
+    }
+
+    .sigil {
+      font-size: 54px;
+      color: #e5c66c;
+      margin-bottom: 18px;
+    }
+
+    h1 {
+      font-size: clamp(42px, 10vw, 82px);
+      line-height: 0.95;
+      margin: 0;
+      color: #f3d77e;
+      text-shadow: 0 0 35px #d4a83c44;
+    }
+
+    .subtitle {
+      font: 13px Arial, sans-serif;
+      letter-spacing: 5px;
+      margin: 22px 0 35px;
+      color: #c6c0a7;
+    }
+
+    .motto {
+      font-size: clamp(19px, 4vw, 26px);
+      font-style: italic;
+      margin: 35px 0;
+    }
+
+    .intro {
+      max-width: 590px;
+      margin: 0 auto 40px;
+      color: #d0d0bd;
+      font: 16px/1.8 Arial, sans-serif;
+    }
+
+    button {
+      background: #d8bd6b;
+      color: #172015;
+      border: 0;
+      border-radius: 30px;
+      padding: 16px 30px;
+      font-weight: bold;
+      letter-spacing: 2px;
+      cursor: pointer;
+    }
+
+    button:hover { background: #f2dc91; }
+
+    #world {
+      display: none;
+      margin-top: 65px;
+      animation: appear 0.8s ease;
+    }
+
+    #world h2 {
+      color: #f3d77e;
+      font-size: 32px;
+    }
+
+    .portals {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+      gap: 15px;
+      margin-top: 30px;
+    }
+
+    .portal {
+      border: 1px solid #a99458;
+      border-radius: 14px;
+      padding: 25px 15px;
+      background: #ffffff0a;
+    }
+
+    .portal h3 {
+      color: #e5c66c;
+      letter-spacing: 3px;
+    }
+
+    .portal p {
+      color: #d0d0bd;
+      font: 14px/1.6 Arial, sans-serif;
+    }
+
+    footer {
+      color: #8e947e;
+      font: 12px Arial, sans-serif;
+      padding: 25px;
+      text-align: center;
+    }
+
+    @keyframes appear {
+      from { opacity: 0; transform: translateY(15px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body>
+  <header>LIL BOOKIN • THE GOLDEN GAME</header>
+
+  <main>
+    <div class="sigil">✺</div>
+    <h1>LIL BOOKIN</h1>
+    <div class="subtitle">A WORLD OF CREATION</div>
+
+    <p class="motto">Freely Receive. Freely Give.</p>
+
+    <p class="intro">
+      A living game of dance, rap, beatboxing, imagination
+      and discovery. Enter with your own style. Explore,
+      experiment and see what you can turn into gold.
+    </p>
+
+    <button onclick="enterWorld()">ENTER THE WORLD</button>
+
+    <section id="world">
+      <h2>Where will you wander?</h2>
+      <p class="intro">
+        Three paths. One ever-growing world.
+        Follow your curiosity.
+      </p>
+
+      <div class="portals">
+        <article class="portal">
+          <h3>PAN</h3>
+          <p>The Wild<br>Nature • Instinct • Movement</p>
+        </article>
+
+        <article class="portal">
+          <h3>EAGLE</h3>
+          <p>The Vision<br>Imagination • Perception • Possibility</p>
+        </article>
+
+        <article class="portal">
+          <h3>NO CHAINS</h3>
+          <p>The Threshold<br>Freedom • Release • Transformation</p>
+        </article>
+      </div>
+
+      <div class="portal" style="margin-top: 18px;">
+        <h3>THE GOLDEN GAME</h3>
+        <p>Discover the Codex. Explore the cheat codes.
+        Turn everything into creative possibility.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>MADE TO BE EXPLORED • LIL BOOKIN</footer>
+
+  <script>
+    function enterWorld() {
+      document.getElementById("world").style.display = "block";
+      document.getElementById("world").scrollIntoView({
+        behavior: "smooth"
+      });
+    }
+  </script>
+</body>
+</html>
