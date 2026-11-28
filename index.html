@@ -300,34 +300,39 @@ footer {
     </div>
 
     
+
 <div id="discovery">
   <h2>🌍 ENTER THE WORLD</h2>
-  <p>Two worlds. Endless ways to play.</p>
+  <p>Three worlds. Endless ways to play.</p>
 
   <div class="portals">
 
     <div class="portal" onclick="discover('THE STREETS')">
-      <span>
-        🏙️<br>
-        THE STREETS
-        <br>
-        <small>Music • Movement • People • Places</small>
-      </span>
+      🏙️<br>
+      THE STREETS
+      <br>
+      <small>Music • Movement • People • Places</small>
     </div>
 
     <div class="portal" onclick="discover('THE WILD')">
-      <span>
-        🌳<br>
-        THE WILD
-        <br>
-        <small>Nature • Imagination • Discovery</small>
-      </span>
+      🌳<br>
+      THE WILD
+      <br>
+      <small>Nature • Imagination • Discovery</small>
+    </div>
+
+    <div class="portal" onclick="discover('THE LAB')">
+      🔬<br>
+      THE LAB
+      <br>
+      <small>Science • Technology • Experimentation</small>
     </div>
 
   </div>
 
   <p>Freely receive. Freely give.</p>
 </div>
+
 
 </section>
 
@@ -345,10 +350,14 @@ function openBook() {
 }
 
 
+
 function discover(name) {
   const messages = {
     "THE STREETS": "WELCOME TO THE STREETS 🏙️ — Where life becomes music. Dance, rap, beatbox, movement and everyday adventures.",
-    "THE WILD": "WELCOME TO THE WILD 🌳 — Explore nature, imagination, symbols, instinct and the unknown. Let creativity run wild."
+
+    "THE WILD": "WELCOME TO THE WILD 🌳 — Explore nature, imagination, symbols, instinct and the unknown. Let creativity run wild.",
+
+    "THE LAB": "WELCOME TO THE LAB 🔬 — Explore science, technology, patterns, experiments and new possibilities. Question everything. Discover something."
   };
 
   document.getElementById("discovery").innerHTML =
