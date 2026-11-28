@@ -316,12 +316,12 @@ h1 {
 
 <script>
 function openBook() {
-  document.getElementById("world").style.display = "block";
-  document.getElementById("world").scrollIntoView({
-    behavior: "smooth"
-  });
-}
+  const book = document.querySelector(".book");
+  const world = document.getElementById("world");
 
+  world.style.display = "block";
+  book.classList.add("open");
+}
 
 
 function discover(name) {
