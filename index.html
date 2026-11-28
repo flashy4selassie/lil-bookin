@@ -346,11 +346,13 @@ function openBook() {
 
 function discover(name) {
   const messages = {
-    "PAN": "🌿 PAN — Enter the wild. Follow instinct. Find your style. Let creativity run free.",
-    "EAGLE": "🦅 EAGLE — Open your vision. See possibilities. Look at the world differently.",
-    "NO CHAINS": "♾️ NO CHAINS — Cross the threshold. Release limitations. Experiment and transform.",
-    "THE GOLDEN GAME": "✺ THE GOLDEN GAME — Everything can become part of Lil Bookin. Freely receive. Freely give."
+    "THE STREETS": "WELCOME TO THE STREETS 🏙️ — Where life becomes music. Dance, rap, beatbox, movement and everyday adventures. Your playground awaits.",
+    "THE WILD": "WELCOME TO THE WILD 🌳 — Explore nature, imagination, symbols, instinct and the unknown. Let creativity run wild."
   };
+
+  document.getElementById("discovery").innerHTML =
+    "<h2>" + name + "</h2><p>" + messages[name] + "</p>";
+}
 
   document.getElementById("discovery").innerText = messages[name];
 }
