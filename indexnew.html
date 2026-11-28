@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#101810">
+<title>Lil Bookin — The Living Console</title>
+<style>
+:root {
+  --night: #0b110d;
+  --forest: #18271b;
+  --moss: #304a32;
+  --gold: #d9b968;
+  --paper: #f1e6c8;
+  --ink: #263326;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  min-height: 100vh;
+  color: #f8edcf;
+  background:
+    radial-gradient(ellipse at 50% 8%, #38583b 0%, transparent 48%),
+    radial-gradient(ellipse at 15% 80%, #1b3324 0%, transparent 38%),
+    linear-gradient(145deg, #101810, #080c0a 72%);
+  font-family: Georgia, "Times New Roman", serif;
+}
+header {
+  padding: 22px 16px 8px;
+  text-align: center;
+  color: var(--gold);
+  font: 700 11px Arial, sans-serif;
+  letter-spacing: 5px;
+}
+main {
+  width: min(1100px, 100%);
+  margin: auto;
+  padding: 18px 18px 70px;
+  text-align: center;
+}
+h1 {
+  margin: 8px 0 5px;
+  color: #f1d27b;
+  font-size: clamp(42px, 9vw, 76px);
+  line-height: .98;
+  letter-spacing: 2px;
+  text-shadow: 0 0 28px #e3bc4c44;
+}
+.subtitle {
+  color: #d0c6a8;
+  font: 700 11px/1.7 Arial, sans-serif;
+  letter-spacing: 4px;
+}
+.motto {
+  margin: 18px 0 34px;
+  color: #e6d8b5;
+  font-size: 20px;
+  font-style: italic;
+}
+
+/* THE BOOK */
+.book {
+  position: relative;
+  width: min(900px, 100%);
+  min-height: 690px;
+  margin: 38px auto 54px;
+  padding: 22px;
+  perspective: 1800px;
+  isolation: isolate;
+  border: 5px solid #9c7c3d;
+  border-radius: 13px 22px 22px 13px;
+  background:
+    linear-gradient(90deg, #b8a477 0 12px, #eee2c1 12px 50%, #d9c9a1 50.2%, #f5ebd2 51%, #d7c69c 100%);
+  box-shadow:
+    0 28px 55px #000c,
+    0 9px 0 #111b12,
+    inset 0 0 0 3px #f6e8c1;
+}
+.book::before {
+  content: "";
+  position: absolute;
+  z-index: 0;
+  inset: 9px auto 9px 0;
+  width: 17px;
+  background: linear-gradient(90deg, #101a12, #536039, #172719);
+  border-right: 2px solid #9c7c3d;
+  border-radius: 5px 0 0 5px;
+  pointer-events: none;
+}
+.book::after {
+  content: "";
+  position: absolute;
+  z-index: 0;
+  top: 12px;
+  right: -12px;
+  bottom: 12px;
+  width: 12px;
+  background: repeating-linear-gradient(to bottom, #f8edcf 0 2px, #c6b68c 3px, #f8edcf 4px);
+  border-radius: 0 5px 5px 0;
+  box-shadow: 3px 4px 8px #0008;
+  pointer-events: none;
+}
+.console {
+  position: absolute;
+  z-index: 1;
+  top: 14px;
+  right: 20px;
+  color: #536047;
+  font: 700 10px Arial, sans-serif;
+  letter-spacing: 2px;
+}
+.pages {
+  position: relative;
+  z-index: 1;
+  min-height: 635px;
+  padding: 42px clamp(18px, 4vw, 48px) 34px;
+  color: var(--ink);
+  text-align: center;
+  background:
+    radial-gradient(ellipse at 50% 0%, #fff9e9 0%, transparent 62%),
+    repeating-linear-gradient(0deg, transparent 0 31px, #6c80501a 32px),
+    linear-gradient(90deg, #f5ebd2, #eee2c1 49.8%, #d6c69e 50%, #f7edda 51%, #f2e7cb);
+  border: 1px solid #bda875;
+  border-radius: 5px;
+  box-shadow: inset 0 0 28px #725c3020;
+}
+#world { display: none; }
+.pages h2 {
+  margin: 0 0 18px;
+  color: #30472e;
+  font-size: clamp(22px, 4vw, 31px);
+  letter-spacing: 1px;
+}
+.pages p {
+  max-width: 650px;
+  margin: 12px auto;
+  line-height: 1.65;
+}
+.pages .section-kicker {
+  margin: 34px 0 17px;
+  color: #82652d;
+  font: 700 10px Arial, sans-serif;
+  letter-spacing: 4px;
+}
+.portals {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+  margin: 24px 0;
+}
+.portal {
+  min-height: 220px;
+  padding: 22px 14px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  border: 2px solid #a88a4d;
+  border-radius: 8px 16px 8px 16px;
+  color: #f7edcf;
+  background:
+    radial-gradient(ellipse at 50% 0%, #536b43, transparent 70%),
+    linear-gradient(145deg, #263d2d, #142219);
+  box-shadow: 0 7px 14px #26332630, inset 0 0 18px #0004;
+  cursor: pointer;
+  transition: transform .22s ease, box-shadow .22s ease, border-color .22s ease;
+}
+.portal:hover, .portal:focus-visible {
+  transform: translateY(-5px) rotate(-.5deg);
+  border-color: #e5c879;
+  box-shadow: 0 12px 20px #26332645, 0 0 18px #d9b96855;
+  outline: none;
+}
+.portal .symbol { font-size: 36px; margin-bottom: 12px; }
+.portal h3 {
+  margin: 0 0 10px;
+  color: #f1d27b;
+  font-size: 18px;
+  letter-spacing: 2px;
+}
+.portal p { margin: 0 0 10px; font-size: 14px; }
+.portal small {
+  color: #d9d0b2;
+  font: 10px/1.6 Arial, sans-serif;
+  letter-spacing: .5px;
+}
+#discovery {
+  min-height: 92px;
+  margin: 26px 0 20px;
+  padding: 22px;
+  border: 1px dashed #9c7c3d;
+  border-radius: 12px;
+  color: #30472e;
+  background: #e3d5b4aa;
+}
+#discovery h2 { color: #785b27; }
+#discovery p { margin-bottom: 0; }
+.page-motto {
+  margin-top: 28px !important;
+  color: #82652d;
+  font-style: italic;
+}
+.cover {
+  position: absolute;
+  inset: -5px;
+  z-index: 5;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 35px 24px;
+  overflow: hidden;
+  transform-origin: left center;
+  transition: transform 1.35s cubic-bezier(.68,-.08,.28,1.08);
+  backface-visibility: hidden;
+  border: 5px solid #bda05b;
+  border-left: 15px solid #172719;
+  border-radius: 8px 18px 18px 8px;
+  color: #f8edcf;
+  background:
+    radial-gradient(circle at 50% 40%, #496244 0%, #263d2a 48%, #111c14 100%);
+  box-shadow:
+    inset 0 0 0 2px #e4c97855,
+    inset 0 0 45px #0009,
+    12px 12px 22px #0008;
+  text-align: center;
+}
+.cover::before {
+  content: "";
+  position: absolute;
+  inset: 17px;
+  border: 1px solid #d8b96599;
+  border-radius: 4px 12px 12px 4px;
+  pointer-events: none;
+}
+.cover::after {
+  content: "✦";
+  position: absolute;
+  top: 27px;
+  color: #d9b968;
+  font-size: 22px;
+  text-shadow: 0 0 14px #f2d88c88;
+}
+.cover-brand {
+  position: relative;
+  z-index: 1;
+  color: #e7cc7b;
+  font: 700 12px Arial, sans-serif;
+  letter-spacing: 5px;
+}
+.cover-mark {
+  position: relative;
+  z-index: 1;
+  margin: 25px 0 12px;
+  color: #f0d27d;
+  font: 700 clamp(78px, 13vw, 118px)/.9 Georgia, serif;
+  letter-spacing: -8px;
+  text-shadow: 4px 5px 0 #111b12, 0 0 24px #e5c87955;
+}
+.cover-worlds {
+  position: relative;
+  z-index: 1;
+  margin: 10px 0;
+  color: #e9d9a9;
+  font-size: 27px;
+  letter-spacing: 7px;
+}
+.cover-title {
+  position: relative;
+  z-index: 1;
+  margin: 12px 0;
+  color: #f4e8c9;
+  font: 700 12px Arial, sans-serif;
+  letter-spacing: 4px;
+}
+.cover-description {
+  position: relative;
+  z-index: 1;
+  max-width: 330px;
+  margin: 7px 0 23px;
+  color: #d6d0b6;
+  font: 10px/1.8 Arial, sans-serif;
+  letter-spacing: 2px;
+}
+.cover-rule {
+  position: relative;
+  z-index: 1;
+  width: 110px;
+  height: 1px;
+  margin: 12px 0;
+  background: linear-gradient(90deg, transparent, #d9b968, transparent);
+}
+.open-button, .close-button {
+  position: relative;
+  z-index: 2;
+  padding: 14px 25px;
+  border: 1px solid #f0d27d;
+  border-radius: 3px;
+  color: #172719;
+  background: linear-gradient(135deg, #f0d27d, #b68d3e);
+  box-shadow: 0 5px 0 #765a2b, 0 9px 18px #0005;
+  font: 700 11px Arial, sans-serif;
+  letter-spacing: 2px;
+  cursor: pointer;
+  transition: transform .2s ease, filter .2s ease;
+}
+.open-button:hover, .close-button:hover {
+  transform: translateY(-2px);
+  filter: brightness(1.12);
+}
+.open-button:active, .close-button:active { transform: translateY(2px); }
+.book.open .cover {
+  transform: rotateY(-158deg);
+  pointer-events: none;
+}
+.close-button {
+  display: none;
+  margin: 10px auto 0;
+  background: linear-gradient(135deg, #e7d8b4, #b9a477);
+}
+.book.open + .book-controls .close-button { display: inline-block; }
+footer {
+  margin-top: 28px;
+  color: #a99d7e;
+  font: 10px Arial, sans-serif;
+  letter-spacing: 3px;
+}
+@media (max-width: 700px) {
+  main { padding-inline: 12px; }
+  .book { min-height: 850px; padding: 12px; }
+  .pages { min-height: 820px; padding: 42px 16px 28px; }
+  .portals { grid-template-columns: 1fr; gap: 11px; }
+  .portal { min-height: 150px; }
+  .cover { padding-inline: 18px; }
+  .cover-brand { letter-spacing: 3px; }
+  .cover-title { letter-spacing: 2px; }
+  .console { right: 14px; font-size: 9px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; }
+}
+</style>
+</head>
+<body>
+<header>LIL BOOKIN RLG</header>
+<main>
+  <h1>LIL BOOKIN</h1>
+  <div class="subtitle">THE WORLD'S FIRST RLG · REAL LIFE GAME</div>
+  <p class="motto">Freely Receive. Freely Give.</p>
+
+  <div class="book" id="book">
+    <div class="console">PLAYER: EVERYBODY</div>
+
+    <section id="world" class="pages" aria-label="Lil Bookin worlds">
+      <h2>WAG1! WELCOME TO LIL BOOKIN 🌍</h2>
+      <p>A living world built through creativity, exploration and play.</p>
+      <p>Dance. Rap. Beatbox. Explore.<br>Turn everyday life into an adventure.</p>
+
+      <div class="section-kicker">CHOOSE YOUR BOOKIN SCAPE</div>
+      <div class="portals">
+        <button class="portal" type="button" onclick="discover('THE STREETS')">
+          <span class="symbol" aria-hidden="true">🏙️</span>
+          <h3>THE STREETS</h3>
+          <p>Where life becomes music.</p>
+          <small>Music · Movement · People · Places</small>
+        </button>
+        <button class="portal" type="button" onclick="discover('THE WILD')">
+          <span class="symbol" aria-hidden="true">🌳</span>
+          <h3>THE WILD</h3>
+          <p>Where imagination runs free.</p>
+          <small>Nature · Instinct · Discovery</small>
+        </button>
+        <button class="portal" type="button" onclick="discover('THE LAB')">
+          <span class="symbol" aria-hidden="true">🔬</span>
+          <h3>THE LAB</h3>
+          <p>Where possibilities are explored.</p>
+          <small>Science · Technology · Experimentation</small>
+        </button>
+      </div>
+
+      <div id="discovery" aria-live="polite">
+        <strong>THREE WORLDS. ENDLESS WAYS TO PLAY.</strong>
+        <p>Choose a scape to step inside.</p>
+      </div>
+      <p class="page-motto">Freely receive. Freely give.</p>
+    </section>
+
+    <div class="cover" id="cover">
+      <div class="cover-brand">LIL BOOKIN RLG</div>
+      <div class="cover-mark">LB</div>
+      <div class="cover-worlds" aria-hidden="true">🏙️ ✦ 🌳 ✦ 🔬</div>
+      <div class="cover-rule"></div>
+      <div class="cover-title">THE LIVING CONSOLE</div>
+      <div class="cover-description">A WORLD OF MUSIC · MOVEMENT · DISCOVERY</div>
+      <div class="cover-rule"></div>
+      <button class="open-button" id="openButton" type="button" onclick="openBook()">OPEN THE BOOK</button>
+    </div>
+  </div>
+
+  <div class="book-controls">
+    <button class="close-button" type="button" onclick="closeBook()">CLOSE THE BOOK</button>
+  </div>
+
+  <footer>NO FINAL PAGE · NO LIMIT TO CREATIVITY</footer>
+</main>
+
+<script>
+function openBook() {
+  const book = document.getElementById("book");
+  book.classList.add("open");
+  document.getElementById("world").style.display = "block";
+  document.getElementById("openButton").setAttribute("aria-expanded", "true");
+}
+
+function closeBook() {
+  const book = document.getElementById("book");
+  book.classList.remove("open");
+  document.getElementById("openButton").setAttribute("aria-expanded", "false");
+}
+
+function discover(name) {
+  const content = {
+    "THE STREETS": {
+      heading: "WELCOME TO THE STREETS 🏙️",
+      text: "Where life becomes music. Explore dance, rap, beatboxing, movement, people, places and everyday adventures."
+    },
+    "THE WILD": {
+      heading: "WELCOME TO THE WILD 🌳",
+      text: "Explore nature, imagination, symbols, instinct and the unknown. Let creativity run wild."
+    },
+    "THE LAB": {
+      heading: "WELCOME TO THE LAB 🔬",
+      text: "Explore science, technology, patterns, experiments and new possibilities. Question everything. Discover something."
+    }
+  };
+  const selected = content[name];
+  if (!selected) return;
+  document.getElementById("discovery").innerHTML =
+    "<h2>" + selected.heading + "</h2><p>" + selected.text + "</p>";
+}
+</script>
+</body>
+</html>
