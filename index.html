@@ -58,170 +58,37 @@ h1 {
   position: relative;
   max-width: 650px;
   margin: 45px auto;
-  padding: 22px 30px 22px 42px;
+  padding: 22px;
+  perspective: 1600px;
+  background: #263a27;
   border: 3px solid #bda05b;
-  border-left: 12px solid #172719;
-  border-radius: 9px 18px 18px 9px;
-
-  background:
-    linear-gradient(to right,
-      #172719 0px,
-      #30432b 22px,
-      #172719 26px,
-      #e8d9b5 27px,
-      #f5e9ca 35px,
-      #263a27 42px,
-      #101a12 100%);
-
-  box-shadow:
-    0 25px 45px #000b,
-    0 8px 0 #111b12,
-    0 12px 0 #bda05b,
-    inset 4px 0 8px #0008;
-
-  transition: transform .5s;
-}
-
-.book:hover {
-  transform: translateY(-4px) rotateY(-2deg);
-}
-
-.book:before {
-  content: "";
-  position: absolute;
-  left: 0;
-  top: 0;
-  bottom: 0;
-  width: 25px;
-  background: linear-gradient(
-    to right,
-    #101a12,
-    #536039,
-    #172719
-  );
-  border-right: 2px solid #bda05b;
-  border-radius: 6px 0 0 6px;
-}
-
-.book:after {
-  content: "";
-  position: absolute;
-  right: -13px;
-  top: 9px;
-  bottom: 9px;
-  width: 13px;
-  background: repeating-linear-gradient(
-    to bottom,
-    #f5e9ca 0px,
-    #f5e9ca 2px,
-    #c9b98e 3px,
-    #f5e9ca 4px
-  );
-  border-radius: 0 5px 5px 0;
-  box-shadow: 3px 4px 8px #0008;
-}
-
-.cover {
-  position: relative;
-  z-index: 1;
-  padding: 35px 15px;
-  border: 3px solid #bda05b;
-  border-radius: 4px 12px 12px 4px;
-  background:
-    radial-gradient(ellipse at center, #405638 0%, #263a27 65%, #101a12 100%);
-  box-shadow:
-    inset 0 0 25px #0009,
-    4px 5px 12px #0008;
-}
-
-
-@keyframes appear {
-  from { opacity: 0; transform: translateY(15px); }
-  to { opacity: 1; transform: translateY(0); }
-}/* THE LIL BOOKIN WORLD MAP */
-
-#discovery {
-  margin-top: 30px;
-  padding: 20px;
-  border: 2px solid #c49a45;
-  border-radius: 18px;
-  background: radial-gradient(ellipse at center, #29472e, #101c19);
-  color: #f5e6bd;
-  text-align: center;
-}
-
-#discovery h2 {
-  color: #e8bd58;
-  letter-spacing: 2px;
-}
-
-#discovery .portals {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 12px;
-  margin: 24px 0;
-}
-
-#discovery .portal {
-  min-height: 90px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  padding: 12px;
-  border: 1px solid #c49a45;
   border-radius: 12px;
-  background: #263d31;
-  color: #fff0c9;
-  cursor: pointer;
-  font-weight: bold;
-  transition: 0.2s;
-}
-
-#discovery .portal:hover {
-  background: #795b2c;
-  transform: translateY(-3px);
-}
-
-
-@media (max-width: 500px) {
-  #discovery .portals {
-    grid-template-columns: 1fr;
-  }
-}
-
-.cover button {
-  position: relative;
-  z-index: 5;
-  display: inline-block;
-  margin-top: 25px;
-  padding: 14px 23px;
-  border: 1px solid #e8cd78;
-  border-radius: 30px;
-  background: #d6b65e;
-  color: #172014;
-  font-weight: bold;
-  letter-spacing: 2px;
-  cursor: pointer;
-}
-
-.cover button:hover {
-  background: #ffe69a;
-  transform: scale(1.03);
-}
-.book {
-  perspective: 1200px;
+  box-shadow: 0 25px 45px #000b;
 }
 
 .cover {
+  position: absolute;
+  inset: 0;
+  z-index: 5;
   transform-origin: left center;
   transition: transform 1.2s ease;
   backface-visibility: hidden;
+  padding: 35px 15px;
+  border: 3px solid #bda05b;
+  border-radius: 9px;
+  background: radial-gradient(
+    ellipse at center,
+    #405638 0%,
+    #263a27 65%,
+    #101a12 100%
+  );
+  box-shadow: inset 0 0 25px #0009;
 }
 
 .book.open .cover {
   transform: rotateY(-150deg);
+  pointer-events: none;
 }
-
 </style>
 </head>
 
