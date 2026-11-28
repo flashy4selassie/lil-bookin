@@ -208,7 +208,19 @@ h1 {
   background: #ffe69a;
   transform: scale(1.03);
 }
+.book {
+  perspective: 1200px;
+}
 
+.cover {
+  transform-origin: left center;
+  transition: transform 1.2s ease;
+  backface-visibility: hidden;
+}
+
+.book.open .cover {
+  transform: rotateY(-150deg);
+}
 
 </style>
 </head>
