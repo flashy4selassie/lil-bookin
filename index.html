@@ -191,6 +191,54 @@ footer {
 @keyframes appear {
   from { opacity: 0; transform: translateY(15px); }
   to { opacity: 1; transform: translateY(0); }
+}/* THE LIL BOOKIN WORLD MAP */
+
+#discovery {
+  margin-top: 30px;
+  padding: 20px;
+  border: 2px solid #c49a45;
+  border-radius: 18px;
+  background: radial-gradient(ellipse at center, #29472e, #101c19);
+  color: #f5e6bd;
+  text-align: center;
+}
+
+#discovery h2 {
+  color: #e8bd58;
+  letter-spacing: 2px;
+}
+
+#discovery .portals {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  margin: 24px 0;
+}
+
+#discovery .portal {
+  min-height: 90px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 12px;
+  border: 1px solid #c49a45;
+  border-radius: 12px;
+  background: #263d31;
+  color: #fff0c9;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.2s;
+}
+
+#discovery .portal:hover {
+  background: #795b2c;
+  transform: translateY(-3px);
+}
+
+@media (max-width: 500px) {
+  #discovery .portals {
+    grid-template-columns: 1fr;
+  }
 }
 </style>
 </head>
